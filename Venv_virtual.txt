@@ -1,0 +1,7 @@
+In order to run python with any imported modules, run these commands:
+	python3 -m venv .venv
+	source .venv/bin/activate
+	pip install (whatever you want to install)
+
+After doing this once, all you have to run is:
+	source .venv/bin/activate
